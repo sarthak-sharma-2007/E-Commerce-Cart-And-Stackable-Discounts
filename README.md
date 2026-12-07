@@ -24,34 +24,6 @@ A C++ Object-Oriented Programming (OOP) project demonstrating dynamic memory man
 * Dynamic Memory Allocation (`new[]` / `delete[]`) & Manual Array Resizing
 * Destructors & Memory Leak Prevention
 
-## 🚀 Getting Started
-
-### Prerequisites
-* A C++ compiler supporting C++11 or later (e.g., `g++`, `clang++`, or MSVC)
-
-### Compilation & Execution
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   cd your-repo-name
-   ```
-
-2. **Compile the program:**
-   ```bash
-   g++ main.cpp -o cart
-   ```
-
-3. **Run the executable:**
-   * **Windows:**
-     ```bash
-     cart.exe
-     ```
-   * **Linux / macOS:**
-     ```bash
-     ./cart
-     ```
-
 ## 📄 Sample Output
 
 ```text
